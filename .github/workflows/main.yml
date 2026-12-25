@@ -21,6 +21,9 @@ jobs:
           username: ${{ secrets.DOCKER_USERNAME }}
           password: ${{ secrets.DOCKER_PASSWORD }}
 
+      - name: Print Success Message
+        run: echo "All checks passed!"
+
       - name: Build and Push Image
         uses: docker/build-push-action@v5
         with:
